@@ -1,3 +1,14 @@
-Descripcion del producto 
-Integrantes
+### Nombre Aplicacion
+---
+**Descripcion Aplicacion**
 
+| Integrantes| Correo | Rol |
+|------|-----|----|
+| Integrante 1 | correo1@ucentral.edu.co | Desarrollador |
+| Integrante 2 | correo2@ucentral.edu.co| Desarrollador |
+| Vinni |vinni9@gmail.com | Asesor |
+
+
+
+
+**La información de esta wiki es de referencia y ha sido generada como ejemplo metodológico, y es susceptible de ser modificada y acomodada según el gusto del lector.**
